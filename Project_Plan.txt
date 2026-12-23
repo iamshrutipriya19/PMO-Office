@@ -1,0 +1,16 @@
+PMO Project Plan
+
+Student Name: Shruti Priya
+BITS ID: 2023we86309
+
+Project Objective:
+Maintain centralized project tracking.
+
+Tasks:
+1. Create inventory.
+2. Prepare project plan.
+3. Update inventory records.
+4. Synchronize changes with GitHub.
+
+Project Status:
+In Progress
